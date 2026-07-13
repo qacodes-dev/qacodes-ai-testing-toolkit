@@ -1,0 +1,113 @@
+{
+  "org": "qacodes-dev",
+  "repos": [
+    {
+      "slug": "qacodes-agent-skills-starter",
+      "name": "Agent Skills Starter",
+      "category": "agent-skills",
+      "type": "content-library",
+      "difficulty": "beginner",
+      "summary": "Reusable QA Agent Skills (SKILL.md) across manual, automation, API, accessibility, security, release and docs.",
+      "gives": ["agent-skills", "skill-metadata", "validation"],
+      "tasks": ["set up agent skills", "standardise agent behaviour", "reuse QA skills"],
+      "repo": "https://github.com/qacodes-dev/qacodes-agent-skills-starter",
+      "guide": "https://qa.codes/ai/agent-skills"
+    },
+    {
+      "slug": "qacodes-ai-qa-prompt-packs",
+      "name": "AI QA Prompt Packs",
+      "category": "prompt-testing",
+      "type": "content-library",
+      "difficulty": "beginner",
+      "summary": "Version-controlled QA prompt packs with metadata across test design, APIs, accessibility, security, bug reporting and more.",
+      "gives": ["prompts", "prompt-metadata"],
+      "tasks": ["find a prompt", "reuse prompts", "prompt library"],
+      "repo": "https://github.com/qacodes-dev/qacodes-ai-qa-prompt-packs",
+      "guide": "https://qa.codes/ai/prompts"
+    },
+    {
+      "slug": "qacodes-playwright-mcp-testing",
+      "name": "Playwright MCP Testing",
+      "category": "mcp",
+      "type": "runnable-project",
+      "difficulty": "intermediate",
+      "summary": "A runnable Playwright + MCP workflow: inspect journeys, generate tests, run them, and analyse failures with traces.",
+      "gives": ["playwright", "mcp-config", "trace-analysis"],
+      "tasks": ["agent-assisted playwright", "ui test generation", "analyse a failing test"],
+      "repo": "https://github.com/qacodes-dev/qacodes-playwright-mcp-testing",
+      "guide": "https://qa.codes/ai/mcp-servers/playwright-mcp"
+    },
+    {
+      "slug": "qacodes-mcp-qa-starter",
+      "name": "MCP QA Starter",
+      "category": "mcp",
+      "type": "starter-template",
+      "difficulty": "intermediate",
+      "summary": "Reusable MCP client configurations and QA workflows with least-privilege, safe defaults.",
+      "gives": ["mcp-configs", "server-setup", "security-guidance"],
+      "tasks": ["set up mcp", "connect agents to tools", "safe mcp config"],
+      "repo": "https://github.com/qacodes-dev/qacodes-mcp-qa-starter",
+      "guide": "https://qa.codes/ai/mcp-servers"
+    },
+    {
+      "slug": "qacodes-rag-for-qa-starter",
+      "name": "RAG for QA Starter",
+      "category": "rag",
+      "type": "runnable-project",
+      "difficulty": "intermediate",
+      "summary": "A local, offline RAG over synthetic QA artefacts with citations and an evaluation set.",
+      "gives": ["rag", "retrieval", "citations", "synthetic-data"],
+      "tasks": ["build a rag", "answer from qa docs", "ground answers"],
+      "repo": "https://github.com/qacodes-dev/qacodes-rag-for-qa-starter",
+      "guide": "https://qa.codes/ai/rag-for-qa"
+    },
+    {
+      "slug": "qacodes-llm-chatbot-testing",
+      "name": "LLM Chatbot Testing",
+      "category": "ai-application-testing",
+      "type": "evaluation-suite",
+      "difficulty": "intermediate",
+      "summary": "Evaluate AI chatbots across functional, context, safety, hallucination, privacy, prompt-injection and tone.",
+      "gives": ["chatbot-tests", "evaluators", "safety-scenarios"],
+      "tasks": ["test a chatbot", "evaluate an assistant", "safety testing"],
+      "repo": "https://github.com/qacodes-dev/qacodes-llm-chatbot-testing",
+      "guide": "https://qa.codes/ai/testing-ai-products"
+    },
+    {
+      "slug": "qacodes-rag-evaluation-suite",
+      "name": "RAG Evaluation Suite",
+      "category": "rag",
+      "type": "evaluation-suite",
+      "difficulty": "advanced",
+      "summary": "Evaluate an existing RAG: precision, recall, citation accuracy, groundedness and no-evidence behaviour.",
+      "gives": ["rag-metrics", "groundedness", "golden-questions"],
+      "tasks": ["evaluate a rag", "measure retrieval", "rag metrics"],
+      "repo": "https://github.com/qacodes-dev/qacodes-rag-evaluation-suite",
+      "guide": "https://qa.codes/ai/rag-for-qa/evaluation"
+    },
+    {
+      "slug": "qacodes-prompt-regression-testing",
+      "name": "Prompt Regression Testing",
+      "category": "prompt-testing",
+      "type": "evaluation-suite",
+      "difficulty": "advanced",
+      "summary": "Test prompt output for format compliance and hallucination, and detect model-to-model regressions.",
+      "gives": ["prompt-tests", "format-compliance", "model-comparison"],
+      "tasks": ["test prompts", "detect model regressions", "format compliance"],
+      "repo": "https://github.com/qacodes-dev/qacodes-prompt-regression-testing",
+      "guide": "https://qa.codes/ai/prompt-engineering"
+    },
+    {
+      "slug": "qacodes-ai-release-risk-agent",
+      "name": "AI Release-Risk Agent",
+      "category": "agentic-workflows",
+      "type": "reference-architecture",
+      "difficulty": "advanced",
+      "summary": "Turn release evidence into ranked risks and an evidence-based go/no-go recommendation for human review.",
+      "gives": ["release-risk", "ranked-risks", "human-approval-gate"],
+      "tasks": ["assess release risk", "go/no-go", "release readiness"],
+      "repo": "https://github.com/qacodes-dev/qacodes-ai-release-risk-agent",
+      "guide": "https://qa.codes/ai/using-ai-agents"
+    }
+  ]
+}

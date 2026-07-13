@@ -1,0 +1,19 @@
+name: AI Testing Toolkit
+slug: ai-testing-toolkit
+repository: qacodes-ai-testing-toolkit
+category: toolkit
+type: starter-template
+difficulty: advanced
+estimated_setup: 10 minutes
+status: active
+website_path: /ai/starter-projects
+verified_at: 2026-07-13
+runtime:
+  - node
+features:
+  - catalogue
+  - task-recommender
+  - shared-rubrics
+  - reporting-templates
+  - decision-guide
+  - ci
